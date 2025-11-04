@@ -1,0 +1,33 @@
+<svg width="350" height="120" viewBox="0 0 350 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景设置为透明 -->
+  <rect width="350" height="120" fill="transparent"/>
+  
+  <!-- 使用路径创建简约线条风格的MALAB字母 -->
+  <!-- M -->
+  <path d="M30,90 L30,30 L50,30 C50,30 50,75 70,55 C90,35 90,30 90,30 L110,30 L110,90" 
+        fill="none" stroke="#90e0ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- A -->
+  <path d="M120,90 L120,30 L160,30 L160,90" 
+        fill="none" stroke="#90e0ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120,60 L160,60" 
+        fill="none" stroke="#90e0ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- L - 重新设计使其更明显 -->
+  <path d="M170,90 L170,25 L210,90" 
+        fill="none" stroke="#90e0ef" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- A -->
+  <path d="M220,90 L220,30 L260,30 L260,90" 
+        fill="none" stroke="#90e0ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M220,60 L260,60" 
+        fill="none" stroke="#90e0ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- B -->
+  <path d="M270,90 L270,30" 
+        fill="none" stroke="#90e0ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M270,30 C270,30 295,30 295,40 C295,50 285,55 270,55" 
+        fill="none" stroke="#90e0ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M270,55 C270,55 295,55 295,65 C295,75 285,80 270,80" 
+        fill="none" stroke="#90e0ef" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
